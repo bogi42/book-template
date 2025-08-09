@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid" xml:lang="en-US">
+  <metadata xmlns:opf="http://www.idpf.org/2007/opf" xmlns:dc="http://purl.org/dc/elements/1.1/" >
+    <dc:identifier id="uid">
+      ADD AN IDENTIFIER HERE! If you have no idea, google for GUID generator. Take your name, follow it by a GUID.
+    </dc:identifier>
+
+    <dc:creator id="book-author">
+      Arthur Author
+    </dc:creator>
+    <meta refines="#book-author" property="role" scheme="marc:relators">
+      aut
+    </meta>
+    <meta refines="#book-author" property="file-as">
+      Author, Arthur
+    </meta>
+
+    <dc:title id="book-title">
+      The Title of the Book
+    </dc:title>
+    <meta refines="#book-title" property="file-as">
+      Title of the Book, The
+    </meta>
+    <meta property="belongs-to-collection" id="book-series">My series of books</meta>
+    <meta refines="#book-series" property="collection-type">series</meta>
+    <meta refines="#book-series" property="group-position">1</meta>
+
+    <dc:publisher>Arthur Author (self-published)</dc:publisher>
+
+    <dc:subject>An Awesome Novel</dc:subject>
+
+    <dc:description>
+      What is this book about?
+
+      Give your readers a few lines. 
+    </dc:description>
+
+    <dc:language>en-GB</dc:language>
+
+    <meta property="dcterms:format">
+      application/epub+zip
+    </meta>
+
+    <meta property="dcterms:rights">
+      Copyright Arthur Author
+    </meta>
+    <meta property="dcterms:rightsHolder">
+      Arthur Author
+    </meta>
+
+    <meta name="cover" content="cover"/>
+
+    <!-- you might want to change that date -->
+    <dc:date id="pubdate">
+      2025
+    </dc:date>
+    <meta property="dcterms:created">
+      2025
+    </meta>
+    <meta property="dcterms:dateCopyrighted">
+      2025
+    </meta>
+
+    <!-- this will be replaced automatigally -->
+    <meta property="dcterms:modified">
+      #TIMESTAMP#
+    </meta>
+
+  </metadata>
+  <manifest>
+    <!-- stuff like your cover, css files, font files! -->
+    <item id="cover" href="img/cover.jpg" media-type="image/jpeg" properties="cover-image" />
+    <item id="css" href="css/novel.css" media-type="text/css" />
+    <item id="oxanium" href="font/oxanium.ttf" media-type="font/ttf" />
+    <item id="deco" href="font/cinzel_deco.ttf" media-type="font/ttf" />
+    <!-- navigation - THIS FILE WILL BE AUTO-GENERATED -->
+    <item id="nav" href="xhtml/navigation.xhtml" properties="nav" media-type="application/xhtml+xml" />

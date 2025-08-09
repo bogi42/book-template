@@ -1,0 +1,196 @@
+@charset "utf-8";
+
+@font-face {
+	font-family: "deco";
+	src: url('../font/cinzel_deco.ttf');
+}
+
+@font-face {
+	font-family: "oxanium";
+	src: url('../font/oxanium.ttf');
+}
+
+body {
+    font-family: 'Calibri', serif; 
+    color: black;
+    background: white;
+	font-size: 14pt;
+}
+
+/***************************************************************************/
+/*   headings   ************************************************************/
+/***************************************************************************/
+h1 {
+	text-transform: uppercase;
+	display: inline;
+	padding: 0px;
+	margin-top: 0.25em;
+	margin-bottom: 0.25em;
+	font-weight: bold;
+	font-size: 140%;
+	text-align:center;
+	font-family: "deco";
+}
+
+/***************************************************************************/
+/*  paragraphs       *******************************************************/
+/***************************************************************************/
+p {
+	text-indent: 1.5em;
+	margin-top: 0.0em;
+	margin-bottom: 0.0em;
+}
+
+/* first paragraph after H1 heading has no intent, but a margin on top! */ 
+h1 + p {
+  text-indent: 0em;
+  margin-top: 1em;
+}
+
+/* first letter in the first paragraph of a H1 heading has a special format */ 
+h1 + p::first-letter {
+	float: left;
+	font-family: "deco", 'Calibri', serif;
+	font-size: 5em;
+	font-weight: 500;
+	line-height: 0.8em;
+	padding-right: 0.1em;
+	padding-left: 0.05em;
+	padding-bottom: 0.2em;
+	vertical-align: top;
+}
+
+/***************************************************************************/
+/*  quotes       *******************************************************/
+/***************************************************************************/
+blockquote {
+  display: block;
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+  margin-left: 2em;
+  margin-right: 2em;
+  padding-left: 1em;
+  background-color:#E9ECEF;
+  border: 0;
+  border-left: 2px solid #888;
+}
+
+blockquote > p {
+  text-indent: 0em;
+}
+
+
+/***************************************************************************/
+/*  codes       *******************************************************o
+    Codes happen when you write markdown like this:
+~~~
+goto code;
+~~~
+
+Or you use blocks like this:  
+
+| first line 
+| second line 
+| ....
+
+/***************************************************************************/
+pre {
+  display: block;
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+  margin-left: 1em;
+  margin-right: 2em;
+  font-family: "oxanium", courier, fixed, monospace;
+  background-color:#E9ECEF;
+  border: 1px solid #808080;
+	border-left: 1px solid #888;
+	border-top: 1px solid #888;
+	-moz-box-shadow: 5px 5px 5px #343A40;
+	-webkit-box-shadow: 5px 5px 5px #343A40;
+	-box-shadow: 5px 5px 5px #343A40;
+  text-indent: 0em;
+  padding-left: 0.5em;
+}
+
+pre > code {
+  display: block;
+  margin: 0em;
+  font-size:12pt;
+  padding: 9px;
+  text-indent: 0em;
+}
+
+div.line-block {
+  display: block;
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+  margin-left: 1em;
+  margin-right: 2em;
+  font-family: "oxanium", courier, fixed, monospace;
+  background-color:#E9ECEF;
+  border: 1px solid #808080;
+	border-left: 1px solid #888;
+	border-top: 1px solid #888;
+	-moz-box-shadow: 5px 5px 5px #343A40;
+	-webkit-box-shadow: 5px 5px 5px #343A40;
+	-box-shadow: 5px 5px 5px #343A40;
+  text-indent: 0em;
+  padding-left: 0.5em;
+}
+
+/***************************************************************************/
+/*  separator       *******************************************************/
+/***************************************************************************/
+hr {
+  border: none;
+  border-top: dashed lightgray;
+  margin: 1em 10em;
+}
+
+/***************************************************************************/
+/*  frontmatter     ********************************************************/
+/*   use these by making a section in your markdown, like this: 
+
+::: releaseinfo 
+Infos about my *release* ...
+::: 
+
+/***************************************************************************/
+*.releaseinfo {
+    font-size: 140%;
+    color: #005A9C;
+    margin-right: 0.4em
+}
+*.pubdate {
+	margin-top: 3em;
+    font-size: 120%;
+    color: #005A9C
+}
+*.legalnotice {
+    font-size: 90%;
+	margin-top: 3em;
+	margin-left: 2em;
+	margin-right: 2em;
+}
+
+/***************************************************************************/
+/*   toc     ***************************************************************/
+/***************************************************************************/
+
+div.toc dl dt {
+    font-weight: normal:
+	font-family: "oxanium";
+}
+
+*.toc {
+    margin-top: 3em
+}
+
+nav#toc li {
+	list-style-type: square;
+	font-family: "oxanium";
+}
+
+nav#toc > ol > li > a {
+    color: #0000ff
+}
